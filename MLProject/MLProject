@@ -1,0 +1,29 @@
+name: telco-churn-training
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      n_estimators:
+        type: int
+        default: 200
+      max_depth:
+        type: int
+        default: 10
+      min_samples_leaf:
+        type: int
+        default: 1
+      train_path:
+        type: str
+        default: telco_churn_preprocessing/train.csv
+      test_path:
+        type: str
+        default: telco_churn_preprocessing/test.csv
+    command: >-
+      python modelling.py
+      --n-estimators {n_estimators}
+      --max-depth {max_depth}
+      --min-samples-leaf {min_samples_leaf}
+      --train-path {train_path}
+      --test-path {test_path}
