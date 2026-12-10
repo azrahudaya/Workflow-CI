@@ -1,0 +1,22 @@
+{
+  "params": {
+    "n_estimators": 200,
+    "max_depth": 10,
+    "min_samples_leaf": 1,
+    "random_state": 42
+  },
+  "metrics": {
+    "training_accuracy_score": 0.864494301994302,
+    "training_precision_score": 0.8094017094017094,
+    "training_recall_score": 0.6377104377104377,
+    "training_f1_score": 0.7133709981167609,
+    "training_log_loss": 0.29956480958492193,
+    "training_roc_auc": 0.9473279555826155,
+    "test_accuracy_score": 0.7957295373665481,
+    "test_precision_score": 0.660377358490566,
+    "test_recall_score": 0.47043010752688175,
+    "test_f1_score": 0.5494505494505495,
+    "test_log_loss": 0.42610697121685576,
+    "test_roc_auc": 0.8351120028312984
+  }
+}
